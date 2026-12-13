@@ -1,0 +1,42 @@
+{
+  "enable_app": true,
+  "enable_app_ios": true,
+  "mostrar_ads": true,
+  "mostrar_ads_ios": true,
+  "latest_app_version": "1.1.10",
+  "latest_app_version_ios": "1.1.10",
+  "min_app_version": "1.1.10",
+  "min_app_version_ios": "1.1.10",
+  "app_store_url": "https://apps.apple.com/us/app/biblia-cba/id6751246297",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.seventhday.bibliacomentario",
+  "launch_ad_message": "😃 ¡Feliz Semana! Esta app ya está disponible en Google Play para los dispositivos Android.\n\nSi esta herramienta ha sido de bendición para ti, no te la quedes solo para ti. Compártela con tus familiares y amigos para que ellos también puedan fortalecer su estudio de la Biblia.\n\n🔎 Búscala en Google Play como \"Biblia + CBA\".",
+  "launch_ad_message_ios": "😃 ¡Feliz Semana! Esta app ya está disponible en Google Play para los dispositivos Android.\n\nSi esta herramienta ha sido de bendición para ti, no te la quedes solo para ti. Compártela con tus familiares y amigos para que ellos también puedan fortalecer su estudio de la Biblia.\n\n🔎 Búscala en Google Play como \"Biblia + CBA\".",
+  "copy_message_header": "Descarga la Biblia con Comentario Bíblico Adventista\n\nApp Store: https://apps.apple.com/app/biblia-cba/id6751246297 \n\nGoogle Play: https://play.google.com/store/apps/details?id=com.seventhday.bibliacomentario",
+  "copy_message_header_ios": "Descarga la Biblia con Comentario Bíblico Adventista\n\nApp Store: https://apps.apple.com/app/biblia-cba/id6751246297 \n\nGoogle Play: https://play.google.com/store/apps/details?id=com.seventhday.bibliacomentario",
+  "message_suscription": "",
+  "message_suscription_ios": "",
+  "cancelar_suscripcion": false,
+  "cancelar_suscripcion_ios": false,
+  "enable_premium_subscription": false,
+  "enable_premium_subscription_ios": true,
+  "ads_config": {
+    "welcome": {
+      "enabled": false,
+      "html": ""
+    },
+    "ads": [
+      {
+        "id": "gracias_tutoriales_2026_11b",
+        "start": "2026-11-26T00:00:00",
+        "end": "2026-12-26T23:59:59",
+        "max_times": 1,
+        "html": "<div style='text-align:center'><img src='https://adventistgo.github.io/iconos/icono_es.png' width='56' height='56' alt='Biblia + CBA'><h3 style='margin:6px 0 0;font-size:20px'>¡Gracias, hermanos!</h3><p style='margin:0;color:#f5a400;font-size:18px;letter-spacing:3px'>★★★★★</p><p style='margin:8px 0 14px;line-height:1.45;font-size:14px'>Por cada reseña y valoración. Nos esforzamos por hacer <b>la mejor app para nuestros hermanos</b>.</p><div style='background-color:#0b5ed7;border-radius:14px;padding:12px'><a href='https://adventistgo.github.io/#tutorial' style='color:#ffffff;text-decoration:none;font-size:15px'><b>Ver los tutoriales en video  →</b></a></div><p style='margin:10px 0 0;font-size:12px;opacity:0.7'>También están siempre en el menú lateral <b>☰</b></p></div>"
+      }
+    ]
+  },
+  "help_section_html": "",
+  "help_section_enabled": false,
+  "footer_drawer_html": "",
+  "dias_sin_ads_nuevos": 7,
+  "tutorial_url": "https://adventistgo.github.io/?lang=es#tutorial"
+}
