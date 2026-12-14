@@ -3,10 +3,10 @@
   "enable_app_ios": true,
   "mostrar_ads": true,
   "mostrar_ads_ios": true,
-  "latest_app_version": "1.1.10",
-  "latest_app_version_ios": "1.1.10",
-  "min_app_version": "1.1.10",
-  "min_app_version_ios": "1.1.10",
+  "latest_app_version": "1.1.11",
+  "latest_app_version_ios": "1.1.11",
+  "min_app_version": "1.1.11",
+  "min_app_version_ios": "1.1.11",
   "app_store_url": "https://apps.apple.com/us/app/biblia-cba/id6751246297",
   "play_store_url": "https://play.google.com/store/apps/details?id=com.seventhday.bibliacomentario",
   "launch_ad_message": "😃 ¡Feliz Semana! Esta app ya está disponible en Google Play para los dispositivos Android.\n\nSi esta herramienta ha sido de bendición para ti, no te la quedes solo para ti. Compártela con tus familiares y amigos para que ellos también puedan fortalecer su estudio de la Biblia.\n\n🔎 Búscala en Google Play como \"Biblia + CBA\".",
@@ -26,11 +26,11 @@
     },
     "ads": [
       {
-        "id": "gracias_tutoriales_2026_11b",
-        "start": "2026-11-26T00:00:00",
-        "end": "2026-12-26T23:59:59",
+        "id": "novedades_1_1_11",
+        "start": "2026-12-14T00:00:00",
+        "end": "2027-01-31T23:59:59",
         "max_times": 1,
-        "html": "<div style='text-align:center'><img src='https://adventistgo.github.io/iconos/icono_es.png' width='56' height='56' alt='Biblia + CBA'><h3 style='margin:6px 0 0;font-size:20px'>¡Gracias, hermanos!</h3><p style='margin:0;color:#f5a400;font-size:18px;letter-spacing:3px'>★★★★★</p><p style='margin:8px 0 14px;line-height:1.45;font-size:14px'>Por cada reseña y valoración. Nos esforzamos por hacer <b>la mejor app para nuestros hermanos</b>.</p><div style='background-color:#0b5ed7;border-radius:14px;padding:12px'><a href='https://adventistgo.github.io/#tutorial' style='color:#ffffff;text-decoration:none;font-size:15px'><b>Ver los tutoriales en video  →</b></a></div><p style='margin:10px 0 0;font-size:12px;opacity:0.7'>También están siempre en el menú lateral <b>☰</b></p></div>"
+        "html": "<div style='text-align:center'><img src='https://adventistgo.github.io/iconos/icono_es.png' width='64' height='64' alt='Biblia + CBA'><p style='margin:10px 0 0;font-size:11px;letter-spacing:2px;color:#8a6ce0'><b>NUEVA VERSIÓN</b></p><h3 style='margin:2px 0 4px;font-size:22px'>Tu Biblia, todavía mejor</h3><p style='margin:0 0 14px;font-size:13.5px;opacity:0.75'>Esto es lo que preparamos para ti</p></div><div style='background-color:rgba(140,100,235,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>✍️ <b>Editor de notas renovado</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Más espacio para escribir y nuevos controles de edición de texto.</p></div><div style='background-color:rgba(30,150,255,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>☁️ <b>Tus notas en la nube</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Notas, listas y resaltados sincronizados entre tu celular y tu tablet con tu cuenta de Google.</p></div><div style='background-color:rgba(255,190,0,0.28);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>🖍️ <b>Resalta solo una parte</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Marca exactamente las palabras que quieres del versículo.</p></div><div style='background-color:rgba(40,190,95,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>📋 <b>Listas con tus propias notas</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Junta versículos con tus títulos y textos, ideal para estudios y sermones.</p></div><div style='background-color:rgba(255,110,60,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>⚡ <b>Abre más rápido</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Aunque el internet esté lento o no tengas conexión.</p></div><p style='margin:14px 4px 14px;line-height:1.45;font-size:14px;text-align:center'>Seguiremos trabajando para hacer <b>la mejor app para nuestros hermanos</b>. Si te gusta, <b>compártela como forma de gratitud</b>: una herramienta así no puede quedar en manos de pocos. 🙏</p><div style='background-color:#1fa855;border-radius:14px;padding:13px;text-align:center'><a href='https://wa.me/?text=%C2%A1Hola%21%20Estoy%20usando%20la%20app%20%2ABiblia%20%2B%20CBA%2A%20y%20creo%20que%20ser%C3%A1%20de%20mucha%20bendici%C3%B3n%20para%20tu%20estudio%20de%20la%20Biblia%3A%20trae%20el%20%2AComentario%20B%C3%ADblico%20Adventista%2A%2C%20los%20%2Acomentarios%20de%20Elena%20de%20White%2A%20y%20muchas%20funciones%20muy%20interesantes.%0A%0ADesc%C3%A1rgala%20gratis%3A%0A%0AAndroid%3A%20https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.seventhday.bibliacomentario%0A%0AiPhone%3A%20https%3A%2F%2Fapps.apple.com%2Fapp%2Fbiblia-cba%2Fid6751246297' style='color:#ffffff;text-decoration:none;font-size:15.5px'><b>Compartir por WhatsApp</b></a></div>"
       }
     ]
   },

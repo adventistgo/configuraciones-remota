@@ -3,10 +3,10 @@
   "enable_app_ios": true,
   "mostrar_ads": false,
   "mostrar_ads_ios": false,
-  "latest_app_version":"1.1.8",
-  "latest_app_version_ios":"1.1.8",
-  "min_app_version": "1.1.9",
-  "min_app_version_ios": "1.1.9",
+  "latest_app_version": "1.1.10",
+  "latest_app_version_ios": "1.1.10",
+  "min_app_version": "1.1.10",
+  "min_app_version_ios": "1.1.10",
   "app_store_url": "https://apps.apple.com/us/app/bible-adventist/id6791771827",
   "play_store_url": "https://play.google.com/store/apps/details?id=com.seventhday.biblecommentary",
   "launch_ad_message": "",
@@ -20,25 +20,25 @@
   "enable_premium_subscription": false,
   "enable_premium_subscription_ios": false,
   "ads_config": {
-  "welcome": {
-    "enabled": false,
-    "html": ""
+    "welcome": {
+      "enabled": false,
+      "html": ""
+    },
+    "ads": [
+      {
+        "id": "whats_new_1_1_10",
+        "start": "2026-12-14T00:00:00",
+        "end": "2027-01-31T23:59:59",
+        "max_times": 1,
+        "html": "<div style='text-align:center'><img src='https://adventistgo.github.io/iconos/icono_en.png' width='64' height='64' alt='Bible Adventist'><p style='margin:10px 0 0;font-size:11px;letter-spacing:2px;color:#8a6ce0'><b>NEW VERSION</b></p><h3 style='margin:2px 0 4px;font-size:22px'>Your Bible, even better</h3><p style='margin:0 0 14px;font-size:13.5px;opacity:0.75'>Here's what we prepared for you</p></div><div style='background-color:rgba(140,100,235,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>✍️ <b>Redesigned note editor</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>More room to write and new text editing tools.</p></div><div style='background-color:rgba(30,150,255,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>☁️ <b>Your notes in the cloud</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Notes, lists and highlights synced between your phone and tablet with your Google account.</p></div><div style='background-color:rgba(255,190,0,0.28);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>🖍️ <b>Highlight just a part</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Mark exactly the words you want in a verse.</p></div><div style='background-color:rgba(40,190,95,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>📋 <b>Lists with your own notes</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Gather verses with your own headings and text, perfect for studies and sermons.</p></div><div style='background-color:rgba(255,110,60,0.24);border-radius:14px;padding:10px 12px;margin:0 0 8px'><p style='margin:0;font-size:14.5px;line-height:1.35'>⚡ <b>Opens faster</b></p><p style='margin:2px 0 0;font-size:13px;line-height:1.4;opacity:0.85'>Even when your internet is slow or you are offline.</p></div><p style='margin:14px 4px 14px;line-height:1.45;font-size:14px;text-align:center'>We will keep working to make <b>the best app for our brothers and sisters</b>. If you like it, <b>share it as a way of gratitude</b>: a tool like this shouldn't stay in the hands of only a few. 🙏</p><div style='background-color:#1fa855;border-radius:14px;padding:13px;text-align:center'><a href='https://wa.me/?text=Hi%21%20I%27m%20using%20the%20%2ABible%20Adventist%2A%20app%20and%20I%20believe%20it%20will%20be%20a%20great%20blessing%20for%20your%20Bible%20study%3A%20it%20includes%20the%20%2ASeventh-day%20Adventist%20Bible%20Commentary%2A%2C%20%2AEllen%20G.%20White%27s%20comments%2A%20and%20many%20very%20interesting%20features.%0A%0ADownload%20it%20for%20free%3A%0A%0AAndroid%3A%20https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.seventhday.biblecommentary%0A%0AiPhone%3A%20https%3A%2F%2Fapps.apple.com%2Fapp%2Fbible-adventist%2Fid6791771827' style='color:#ffffff;text-decoration:none;font-size:15.5px'><b>Share on WhatsApp</b></a></div>"
+      }
+    ]
   },
-  "ads": [
-    {
-      "id": "thanks_tutorials_2026_11",
-      "start": "2026-11-26T00:00:00",
-      "end": "2026-12-26T23:59:59",
-      "max_times": 1,
-      "html": "<div style='text-align:center'><img src='https://adventistgo.github.io/iconos/icono_en.png' width='56' height='56' alt='Bible Adventist'><h3 style='margin:6px 0 0;font-size:20px'>Thank you, friends!</h3><p style='margin:0;color:#f5a400;font-size:18px;letter-spacing:3px'>★★★★★</p><p style='margin:8px 0 14px;line-height:1.45;font-size:14px'>For every review and rating. We work hard to make <b>the best app for our brothers and sisters</b>.</p><div style='background-color:#0b5ed7;border-radius:14px;padding:12px'><a href='https://adventistgo.github.io/?lang=en#tutorial' style='color:#ffffff;text-decoration:none;font-size:15px'><b>Watch the video tutorials  →</b></a></div><p style='margin:10px 0 0;font-size:12px;opacity:0.7'>You can always find them in the side menu <b>☰</b></p></div>"
-    }
-  ]
-},
   "help_section_html": "seccion ayuda",
   "help_section_enabled": false,
   "footer_drawer_html": "",
   "commentary": true,
   "commentary_ios": true,
   "dias_sin_ads_nuevos": 7,
-  "tutorial_url" : "https://adventistgo.github.io/?lang=en#tutorial"
+  "tutorial_url": "https://adventistgo.github.io/?lang=en#tutorial"
 }
