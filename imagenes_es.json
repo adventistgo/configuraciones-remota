@@ -1,0 +1,1696 @@
+{
+ "format": 1,
+ "themes": [
+  {
+   "id": "navidad",
+   "name": "Navidad",
+   "from": "12-01",
+   "to": "12-31",
+   "order": 1,
+   "verses": [
+    {
+     "book": 490,
+     "chapter": 2,
+     "verses": [
+      11
+     ],
+     "preset": "gracia",
+     "emph": [
+      "Salvador,"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 9,
+     "verses": [
+      6
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "Admirable,"
+     ]
+    },
+    {
+     "book": 500,
+     "chapter": 3,
+     "verses": [
+      16
+     ],
+     "preset": "luna",
+     "emph": [
+      "amó"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 1,
+     "verses": [
+      23
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "Emanuel,"
+     ]
+    },
+    {
+     "book": 490,
+     "chapter": 2,
+     "verses": [
+      14
+     ],
+     "preset": "aula",
+     "emph": [
+      "Gloria"
+     ]
+    },
+    {
+     "book": 500,
+     "chapter": 1,
+     "verses": [
+      14
+     ],
+     "preset": "silencio",
+     "emph": [
+      "Verbo"
+     ]
+    },
+    {
+     "book": 490,
+     "chapter": 2,
+     "verses": [
+      10
+     ],
+     "preset": "jardin",
+     "emph": [
+      "gozo,"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 2,
+     "verses": [
+      10
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "estrella,"
+     ]
+    },
+    {
+     "book": 610,
+     "chapter": 1,
+     "verses": [
+      15
+     ],
+     "preset": "recortes",
+     "emph": [
+      "salvar"
+     ]
+    },
+    {
+     "book": 480,
+     "chapter": 10,
+     "verses": [
+      45
+     ],
+     "preset": "mar",
+     "emph": [
+      "servir,"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ano_nuevo",
+   "name": "Año Nuevo",
+   "from": "12-26",
+   "to": "01-15",
+   "order": 2,
+   "verses": [
+    {
+     "book": 310,
+     "chapter": 3,
+     "verses": [
+      22,
+      23
+     ],
+     "preset": "gracia",
+     "emph": [
+      "misericordias"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 43,
+     "verses": [
+      19
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "nueva"
+     ]
+    },
+    {
+     "book": 540,
+     "chapter": 5,
+     "verses": [
+      17
+     ],
+     "preset": "recortes",
+     "emph": [
+      "nueva"
+     ]
+    },
+    {
+     "book": 300,
+     "chapter": 29,
+     "verses": [
+      11
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "esperanza"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 16,
+     "verses": [
+      3
+     ],
+     "preset": "diario",
+     "emph": [
+      "Encomienda"
+     ]
+    },
+    {
+     "book": 570,
+     "chapter": 3,
+     "verses": [
+      13,
+      14
+     ],
+     "preset": "mar",
+     "emph": [
+      "prosigo"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 90,
+     "verses": [
+      12
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "sabiduría."
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 37,
+     "verses": [
+      5
+     ],
+     "preset": "jardin",
+     "emph": [
+      "Encomienda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pascua",
+   "name": "Semana Santa",
+   "from": "2027-03-14",
+   "to": "2027-04-04",
+   "order": 3,
+   "verses": [
+    {
+     "book": 290,
+     "chapter": 53,
+     "verses": [
+      5
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "herido"
+     ]
+    },
+    {
+     "book": 500,
+     "chapter": 11,
+     "verses": [
+      25
+     ],
+     "preset": "gracia",
+     "emph": [
+      "resurrección"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 28,
+     "verses": [
+      6
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "resucitado,"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 5,
+     "verses": [
+      8
+     ],
+     "preset": "luna",
+     "emph": [
+      "amor"
+     ]
+    },
+    {
+     "book": 500,
+     "chapter": 15,
+     "verses": [
+      13
+     ],
+     "preset": "silencio",
+     "emph": [
+      "amor"
+     ]
+    },
+    {
+     "book": 670,
+     "chapter": 2,
+     "verses": [
+      24
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "sanados."
+     ]
+    },
+    {
+     "book": 530,
+     "chapter": 15,
+     "verses": [
+      55
+     ],
+     "preset": "recortes",
+     "emph": [
+      "victoria?"
+     ]
+    },
+    {
+     "book": 550,
+     "chapter": 2,
+     "verses": [
+      20
+     ],
+     "preset": "mar",
+     "emph": [
+      "Cristo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madres",
+   "name": "Día de la Madre",
+   "from": "05-01",
+   "to": "05-31",
+   "order": 4,
+   "verses": [
+    {
+     "book": 240,
+     "chapter": 31,
+     "verses": [
+      28
+     ],
+     "preset": "jardin",
+     "emph": [
+      "bienaventurada;"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 31,
+     "verses": [
+      30
+     ],
+     "preset": "gracia",
+     "emph": [
+      "alabada."
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 66,
+     "verses": [
+      13
+     ],
+     "preset": "silencio",
+     "emph": [
+      "madre"
+     ]
+    },
+    {
+     "book": 620,
+     "chapter": 1,
+     "verses": [
+      5
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "fe"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 31,
+     "verses": [
+      25
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "Fuerza"
+     ]
+    },
+    {
+     "book": 80,
+     "chapter": 1,
+     "verses": [
+      16
+     ],
+     "preset": "diario",
+     "emph": [
+      "Dios"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 1,
+     "verses": [
+      8
+     ],
+     "preset": "luna",
+     "emph": [
+      "madre;"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 127,
+     "verses": [
+      3
+     ],
+     "preset": "mar",
+     "emph": [
+      "herencia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "padres",
+   "name": "Día del Padre",
+   "from": "06-01",
+   "to": "06-30",
+   "order": 5,
+   "verses": [
+    {
+     "book": 230,
+     "chapter": 103,
+     "verses": [
+      13
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "padre"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 20,
+     "verses": [
+      7
+     ],
+     "preset": "gracia",
+     "emph": [
+      "justo;"
+     ]
+    },
+    {
+     "book": 560,
+     "chapter": 6,
+     "verses": [
+      4
+     ],
+     "preset": "recortes",
+     "emph": [
+      "padres,"
+     ]
+    },
+    {
+     "book": 60,
+     "chapter": 24,
+     "verses": [
+      15
+     ],
+     "preset": "aula",
+     "emph": [
+      "Jehová."
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 22,
+     "verses": [
+      6
+     ],
+     "preset": "diario",
+     "emph": [
+      "Instruye"
+     ]
+    },
+    {
+     "book": 580,
+     "chapter": 3,
+     "verses": [
+      21
+     ],
+     "preset": "silencio",
+     "emph": [
+      "Padres,"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 127,
+     "verses": [
+      1
+     ],
+     "preset": "mar",
+     "emph": [
+      "Jehová"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ninos",
+   "name": "Día del Niño",
+   "from": "08-01",
+   "to": "08-31",
+   "order": 6,
+   "verses": [
+    {
+     "book": 480,
+     "chapter": 10,
+     "verses": [
+      14
+     ],
+     "preset": "diario",
+     "emph": [
+      "niños"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 18,
+     "verses": [
+      3
+     ],
+     "preset": "aula",
+     "emph": [
+      "niños,"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 127,
+     "verses": [
+      3
+     ],
+     "preset": "jardin",
+     "emph": [
+      "herencia"
+     ]
+    },
+    {
+     "book": 610,
+     "chapter": 4,
+     "verses": [
+      12
+     ],
+     "preset": "recortes",
+     "emph": [
+      "joven,"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 22,
+     "verses": [
+      6
+     ],
+     "preset": "notas",
+     "emph": [
+      "Instruye"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 19,
+     "verses": [
+      14
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "niños"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sabado",
+   "name": "Sábado",
+   "order": 10,
+   "verses": [
+    {
+     "book": 20,
+     "chapter": 20,
+     "verses": [
+      8
+     ],
+     "preset": "gracia",
+     "emph": [
+      "sábado"
+     ]
+    },
+    {
+     "book": 10,
+     "chapter": 2,
+     "verses": [
+      3
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "bendijo"
+     ]
+    },
+    {
+     "book": 480,
+     "chapter": 2,
+     "verses": [
+      27
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "sábado"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 58,
+     "verses": [
+      13
+     ],
+     "preset": "luna",
+     "emph": [
+      "delicia,"
+     ]
+    },
+    {
+     "book": 330,
+     "chapter": 20,
+     "verses": [
+      12
+     ],
+     "preset": "silencio",
+     "emph": [
+      "señal"
+     ]
+    },
+    {
+     "book": 650,
+     "chapter": 4,
+     "verses": [
+      9
+     ],
+     "preset": "mar",
+     "emph": [
+      "reposo"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 66,
+     "verses": [
+      23
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "sábado,"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 11,
+     "verses": [
+      28
+     ],
+     "preset": "jardin",
+     "emph": [
+      "descansar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esperanza",
+   "name": "Esperanza",
+   "order": 11,
+   "verses": [
+    {
+     "book": 300,
+     "chapter": 29,
+     "verses": [
+      11
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "esperanza"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 15,
+     "verses": [
+      13
+     ],
+     "preset": "jardin",
+     "emph": [
+      "esperanza"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 40,
+     "verses": [
+      31
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "alas"
+     ]
+    },
+    {
+     "book": 310,
+     "chapter": 3,
+     "verses": [
+      22,
+      23
+     ],
+     "preset": "gracia",
+     "emph": [
+      "misericordias"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 42,
+     "verses": [
+      11
+     ],
+     "preset": "diario",
+     "emph": [
+      "Espera"
+     ]
+    },
+    {
+     "book": 650,
+     "chapter": 6,
+     "verses": [
+      19
+     ],
+     "preset": "mar",
+     "emph": [
+      "ancla"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 8,
+     "verses": [
+      28
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "bien,"
+     ]
+    },
+    {
+     "book": 730,
+     "chapter": 21,
+     "verses": [
+      4
+     ],
+     "preset": "luna",
+     "emph": [
+      "lágrima"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fe",
+   "name": "Fe",
+   "order": 12,
+   "verses": [
+    {
+     "book": 650,
+     "chapter": 11,
+     "verses": [
+      1
+     ],
+     "preset": "gracia",
+     "emph": [
+      "fe"
+     ]
+    },
+    {
+     "book": 650,
+     "chapter": 11,
+     "verses": [
+      6
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "fe"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 10,
+     "verses": [
+      17
+     ],
+     "preset": "silencio",
+     "emph": [
+      "fe"
+     ]
+    },
+    {
+     "book": 480,
+     "chapter": 9,
+     "verses": [
+      23
+     ],
+     "preset": "aula",
+     "emph": [
+      "posible."
+     ]
+    },
+    {
+     "book": 560,
+     "chapter": 2,
+     "verses": [
+      8
+     ],
+     "preset": "recortes",
+     "emph": [
+      "gracia"
+     ]
+    },
+    {
+     "book": 540,
+     "chapter": 5,
+     "verses": [
+      7
+     ],
+     "preset": "mar",
+     "emph": [
+      "fe,"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 17,
+     "verses": [
+      20
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "fe"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 1,
+     "verses": [
+      17
+     ],
+     "preset": "luna",
+     "emph": [
+      "fe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amor",
+   "name": "Amor",
+   "order": 13,
+   "verses": [
+    {
+     "book": 500,
+     "chapter": 3,
+     "verses": [
+      16
+     ],
+     "preset": "gracia",
+     "emph": [
+      "amó"
+     ]
+    },
+    {
+     "book": 530,
+     "chapter": 13,
+     "verses": [
+      4
+     ],
+     "preset": "jardin",
+     "emph": [
+      "amor"
+     ]
+    },
+    {
+     "book": 690,
+     "chapter": 4,
+     "verses": [
+      8
+     ],
+     "preset": "silencio",
+     "emph": [
+      "amor."
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 8,
+     "verses": [
+      38,
+      39
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "amor"
+     ]
+    },
+    {
+     "book": 500,
+     "chapter": 15,
+     "verses": [
+      13
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "amor"
+     ]
+    },
+    {
+     "book": 530,
+     "chapter": 13,
+     "verses": [
+      13
+     ],
+     "preset": "recortes",
+     "emph": [
+      "amor."
+     ]
+    },
+    {
+     "book": 690,
+     "chapter": 4,
+     "verses": [
+      19
+     ],
+     "preset": "diario",
+     "emph": [
+      "amamos"
+     ]
+    },
+    {
+     "book": 300,
+     "chapter": 31,
+     "verses": [
+      3
+     ],
+     "preset": "luna",
+     "emph": [
+      "amor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paz",
+   "name": "Paz",
+   "order": 14,
+   "verses": [
+    {
+     "book": 500,
+     "chapter": 14,
+     "verses": [
+      27
+     ],
+     "preset": "silencio",
+     "emph": [
+      "paz"
+     ]
+    },
+    {
+     "book": 570,
+     "chapter": 4,
+     "verses": [
+      7
+     ],
+     "preset": "luna",
+     "emph": [
+      "paz"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 26,
+     "verses": [
+      3
+     ],
+     "preset": "jardin",
+     "emph": [
+      "paz"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 4,
+     "verses": [
+      8
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "paz"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 11,
+     "verses": [
+      28
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "descansar."
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 23,
+     "verses": [
+      1
+     ],
+     "preset": "gracia",
+     "emph": [
+      "pastor;"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 5,
+     "verses": [
+      1
+     ],
+     "preset": "mar",
+     "emph": [
+      "paz"
+     ]
+    },
+    {
+     "book": 40,
+     "chapter": 6,
+     "verses": [
+      24,
+      25,
+      26
+     ],
+     "preset": "diario",
+     "emph": [
+      "paz."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fortaleza",
+   "name": "Fortaleza",
+   "order": 15,
+   "verses": [
+    {
+     "book": 570,
+     "chapter": 4,
+     "verses": [
+      13
+     ],
+     "preset": "recortes",
+     "emph": [
+      "Cristo"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 41,
+     "verses": [
+      10
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "No",
+      "temas,"
+     ]
+    },
+    {
+     "book": 60,
+     "chapter": 1,
+     "verses": [
+      9
+     ],
+     "preset": "aula",
+     "emph": [
+      "valiente;"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 46,
+     "verses": [
+      1
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "amparo"
+     ]
+    },
+    {
+     "book": 540,
+     "chapter": 12,
+     "verses": [
+      9
+     ],
+     "preset": "gracia",
+     "emph": [
+      "gracia;"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 40,
+     "verses": [
+      29
+     ],
+     "preset": "mar",
+     "emph": [
+      "fuerzas"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 27,
+     "verses": [
+      1
+     ],
+     "preset": "luna",
+     "emph": [
+      "luz"
+     ]
+    },
+    {
+     "book": 50,
+     "chapter": 31,
+     "verses": [
+      6
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "Esforzaos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gratitud",
+   "name": "Gratitud",
+   "order": 16,
+   "verses": [
+    {
+     "book": 590,
+     "chapter": 5,
+     "verses": [
+      18
+     ],
+     "preset": "gracia",
+     "emph": [
+      "Dad",
+      "gracias"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 100,
+     "verses": [
+      4
+     ],
+     "preset": "jardin",
+     "emph": [
+      "gracias,"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 107,
+     "verses": [
+      1
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "bueno;"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 118,
+     "verses": [
+      24
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "día"
+     ]
+    },
+    {
+     "book": 580,
+     "chapter": 3,
+     "verses": [
+      17
+     ],
+     "preset": "silencio",
+     "emph": [
+      "gracias"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 103,
+     "verses": [
+      2
+     ],
+     "preset": "diario",
+     "emph": [
+      "Bendice,"
+     ]
+    },
+    {
+     "book": 570,
+     "chapter": 4,
+     "verses": [
+      6
+     ],
+     "preset": "luna",
+     "emph": [
+      "gracias."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "promesas",
+   "name": "Promesas",
+   "order": 17,
+   "verses": [
+    {
+     "book": 500,
+     "chapter": 14,
+     "verses": [
+      2,
+      3
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "vendré"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 41,
+     "verses": [
+      10
+     ],
+     "preset": "gracia",
+     "emph": [
+      "contigo;"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 28,
+     "verses": [
+      20
+     ],
+     "preset": "luna",
+     "emph": [
+      "con",
+      "vosotros"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 8,
+     "verses": [
+      28
+     ],
+     "preset": "jardin",
+     "emph": [
+      "bien,"
+     ]
+    },
+    {
+     "book": 570,
+     "chapter": 4,
+     "verses": [
+      19
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "suplirá"
+     ]
+    },
+    {
+     "book": 690,
+     "chapter": 1,
+     "verses": [
+      9
+     ],
+     "preset": "silencio",
+     "emph": [
+      "perdonar"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 3,
+     "verses": [
+      5,
+      6
+     ],
+     "preset": "diario",
+     "emph": [
+      "Fíate"
+     ]
+    },
+    {
+     "book": 730,
+     "chapter": 22,
+     "verses": [
+      12
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "pronto,"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "segunda_venida",
+   "name": "Segunda Venida",
+   "order": 18,
+   "verses": [
+    {
+     "book": 500,
+     "chapter": 14,
+     "verses": [
+      2,
+      3
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "vendré"
+     ]
+    },
+    {
+     "book": 590,
+     "chapter": 4,
+     "verses": [
+      16,
+      17
+     ],
+     "preset": "luna",
+     "emph": [
+      "descenderá"
+     ]
+    },
+    {
+     "book": 730,
+     "chapter": 22,
+     "verses": [
+      12
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "pronto,"
+     ]
+    },
+    {
+     "book": 510,
+     "chapter": 1,
+     "verses": [
+      11
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "vendrá"
+     ]
+    },
+    {
+     "book": 730,
+     "chapter": 1,
+     "verses": [
+      7
+     ],
+     "preset": "gracia",
+     "emph": [
+      "viene"
+     ]
+    },
+    {
+     "book": 470,
+     "chapter": 24,
+     "verses": [
+      44
+     ],
+     "preset": "aula",
+     "emph": [
+      "preparados;"
+     ]
+    },
+    {
+     "book": 730,
+     "chapter": 21,
+     "verses": [
+      4
+     ],
+     "preset": "silencio",
+     "emph": [
+      "lágrima"
+     ]
+    },
+    {
+     "book": 630,
+     "chapter": 2,
+     "verses": [
+      13
+     ],
+     "preset": "mar",
+     "emph": [
+      "esperanza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "name": "Familia",
+   "order": 19,
+   "verses": [
+    {
+     "book": 60,
+     "chapter": 24,
+     "verses": [
+      15
+     ],
+     "preset": "gracia",
+     "emph": [
+      "Jehová."
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 127,
+     "verses": [
+      1
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "Jehová"
+     ]
+    },
+    {
+     "book": 560,
+     "chapter": 4,
+     "verses": [
+      32
+     ],
+     "preset": "jardin",
+     "emph": [
+      "benignos"
+     ]
+    },
+    {
+     "book": 580,
+     "chapter": 3,
+     "verses": [
+      13
+     ],
+     "preset": "diario",
+     "emph": [
+      "perdonándoos"
+     ]
+    },
+    {
+     "book": 240,
+     "chapter": 22,
+     "verses": [
+      6
+     ],
+     "preset": "aula",
+     "emph": [
+      "Instruye"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 133,
+     "verses": [
+      1
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "armonía!"
+     ]
+    },
+    {
+     "book": 530,
+     "chapter": 16,
+     "verses": [
+      14
+     ],
+     "preset": "silencio",
+     "emph": [
+      "amor."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jovenes",
+   "name": "Jóvenes",
+   "order": 20,
+   "verses": [
+    {
+     "book": 610,
+     "chapter": 4,
+     "verses": [
+      12
+     ],
+     "preset": "recortes",
+     "emph": [
+      "joven,"
+     ]
+    },
+    {
+     "book": 250,
+     "chapter": 12,
+     "verses": [
+      1
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "Acuérdate"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 119,
+     "verses": [
+      9
+     ],
+     "preset": "diario",
+     "emph": [
+      "palabra."
+     ]
+    },
+    {
+     "book": 300,
+     "chapter": 1,
+     "verses": [
+      7
+     ],
+     "preset": "aula",
+     "emph": [
+      "niño;"
+     ]
+    },
+    {
+     "book": 620,
+     "chapter": 2,
+     "verses": [
+      22
+     ],
+     "preset": "mar",
+     "emph": [
+      "Huye"
+     ]
+    },
+    {
+     "book": 520,
+     "chapter": 12,
+     "verses": [
+      2
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "renovación"
+     ]
+    },
+    {
+     "book": 570,
+     "chapter": 4,
+     "verses": [
+      13
+     ],
+     "preset": "luna",
+     "emph": [
+      "Cristo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "animo",
+   "name": "Ánimo",
+   "order": 21,
+   "verses": [
+    {
+     "book": 470,
+     "chapter": 11,
+     "verses": [
+      28
+     ],
+     "preset": "gracia",
+     "emph": [
+      "descansar."
+     ]
+    },
+    {
+     "book": 670,
+     "chapter": 5,
+     "verses": [
+      7
+     ],
+     "preset": "jardin",
+     "emph": [
+      "ansiedad"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 34,
+     "verses": [
+      18
+     ],
+     "preset": "silencio",
+     "emph": [
+      "Cercano"
+     ]
+    },
+    {
+     "book": 290,
+     "chapter": 43,
+     "verses": [
+      2
+     ],
+     "preset": "mar",
+     "emph": [
+      "aguas,"
+     ]
+    },
+    {
+     "book": 500,
+     "chapter": 16,
+     "verses": [
+      33
+     ],
+     "preset": "amanecer",
+     "emph": [
+      "ánimo,"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 30,
+     "verses": [
+      5
+     ],
+     "preset": "estrellas",
+     "emph": [
+      "alegría."
+     ]
+    },
+    {
+     "book": 540,
+     "chapter": 4,
+     "verses": [
+      17
+     ],
+     "preset": "pergamino",
+     "emph": [
+      "gloria;"
+     ]
+    },
+    {
+     "book": 230,
+     "chapter": 55,
+     "verses": [
+      22
+     ],
+     "preset": "diario",
+     "emph": [
+      "carga,"
+     ]
+    }
+   ]
+  }
+ ]
+}
