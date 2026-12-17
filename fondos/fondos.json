@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "base": "https://raw.githubusercontent.com/adventistgo/configuraciones-remota/refs/heads/main/fondos/",
+ "thumbs": "thumbs/",
+ "categories": [
+  {
+   "id": "naturaleza",
+   "name": {
+    "es": "Naturaleza",
+    "en": "Nature",
+    "pt": "Natureza"
+   },
+   "order": 1,
+   "photos": [
+    "naturaleza/naturaleza_01.jpg",
+    "naturaleza/naturaleza_02.jpg",
+    "naturaleza/naturaleza_03.jpg",
+    "naturaleza/naturaleza_04.jpg",
+    "naturaleza/naturaleza_05.jpg",
+    "naturaleza/naturaleza_06.jpg",
+    "naturaleza/naturaleza_07.jpg",
+    "naturaleza/naturaleza_08.jpg",
+    "naturaleza/naturaleza_09.jpg",
+    "naturaleza/naturaleza_10.jpg",
+    "naturaleza/naturaleza_11.jpg",
+    "naturaleza/naturaleza_12.jpg",
+    "naturaleza/naturaleza_13.jpg",
+    "naturaleza/naturaleza_14.jpg",
+    "naturaleza/naturaleza_15.jpg",
+    "naturaleza/naturaleza_16.jpg",
+    "naturaleza/naturaleza_17.jpg",
+    "naturaleza/naturaleza_18.jpg",
+    "naturaleza/naturaleza_19.jpg",
+    "naturaleza/naturaleza_20.jpg",
+    "naturaleza/naturaleza_21.jpg"
+   ]
+  },
+  {
+   "id": "cielo",
+   "name": {
+    "es": "Cielo",
+    "en": "Sky",
+    "pt": "Céu"
+   },
+   "order": 2,
+   "photos": [
+    "cielo/cielo_01.jpg",
+    "cielo/cielo_02.jpg",
+    "cielo/cielo_03.jpg",
+    "cielo/cielo_04.jpg",
+    "cielo/cielo_05.jpg",
+    "cielo/cielo_06.jpg",
+    "cielo/cielo_07.jpg",
+    "cielo/cielo_08.jpg",
+    "cielo/cielo_09.jpg",
+    "cielo/cielo_10.jpg",
+    "cielo/cielo_11.jpg",
+    "cielo/cielo_12.jpg",
+    "cielo/cielo_13.jpg",
+    "cielo/cielo_14.jpg"
+   ]
+  },
+  {
+   "id": "animales",
+   "name": {
+    "es": "Animales",
+    "en": "Animals",
+    "pt": "Animais"
+   },
+   "order": 3,
+   "photos": [
+    "animales/animales_01.jpg",
+    "animales/animales_02.jpg",
+    "animales/animales_03.jpg",
+    "animales/animales_04.jpg",
+    "animales/animales_05.jpg",
+    "animales/animales_06.jpg",
+    "animales/animales_07.jpg",
+    "animales/animales_08.jpg",
+    "animales/animales_09.jpg",
+    "animales/animales_10.jpg",
+    "animales/animales_11.jpg",
+    "animales/animales_12.jpg",
+    "animales/animales_13.jpg",
+    "animales/animales_14.jpg",
+    "animales/animales_15.jpg",
+    "animales/animales_16.jpg",
+    "animales/animales_17.jpg",
+    "animales/animales_18.jpg",
+    "animales/animales_19.jpg",
+    "animales/animales_20.jpg",
+    "animales/animales_21.jpg",
+    "animales/animales_22.jpg",
+    "animales/animales_23.jpg",
+    "animales/animales_24.jpg"
+   ]
+  },
+  {
+   "id": "flores",
+   "name": {
+    "es": "Flores",
+    "en": "Flowers",
+    "pt": "Flores"
+   },
+   "order": 4,
+   "photos": [
+    "flores/flores_01.jpg",
+    "flores/flores_02.jpg",
+    "flores/flores_03.jpg",
+    "flores/flores_04.jpg",
+    "flores/flores_05.jpg",
+    "flores/flores_06.jpg",
+    "flores/flores_07.jpg"
+   ]
+  },
+  {
+   "id": "mar",
+   "name": {
+    "es": "Mar",
+    "en": "Sea",
+    "pt": "Mar"
+   },
+   "order": 5,
+   "photos": [
+    "mar/mar_01.jpg",
+    "mar/mar_02.jpg",
+    "mar/mar_03.jpg",
+    "mar/mar_04.jpg",
+    "mar/mar_05.jpg",
+    "mar/mar_06.jpg",
+    "mar/mar_07.jpg"
+   ]
+  },
+  {
+   "id": "noche",
+   "name": {
+    "es": "Noche",
+    "en": "Night",
+    "pt": "Noite"
+   },
+   "order": 6,
+   "photos": [
+    "noche/noche_01.jpg",
+    "noche/noche_02.jpg",
+    "noche/noche_03.jpg",
+    "noche/noche_04.jpg",
+    "noche/noche_05.jpg",
+    "noche/noche_06.jpg",
+    "noche/noche_07.jpg"
+   ]
+  }
+ ]
+}
