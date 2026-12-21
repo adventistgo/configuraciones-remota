@@ -17,7 +17,7 @@
   "message_suscription_ios": "",
   "cancelar_suscripcion": false,
   "cancelar_suscripcion_ios": false,
-  "enable_premium_subscription": false,
+  "enable_premium_subscription": true,
   "enable_premium_subscription_ios": true,
   "ads_config": {
     "welcome": {
